@@ -29,7 +29,7 @@ function liftVeil() {
   document.body.classList.remove("locked");
   startHeroVideo();
   setTimeout(() => hero.classList.add("lit"), reduceMotion ? 0 : 700);
-  setTimeout(() => veil.classList.add("gone"), reduceMotion ? 0 : 1900);
+  setTimeout(() => veil.classList.add("gone"), reduceMotion ? 0 : 1800);
 }
 
 document.body.classList.add("locked");
@@ -136,6 +136,9 @@ const io = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.2, rootMargin: "0px 0px -60px 0px" });
 $$(".reveal").forEach((el) => io.observe(el));
+
+// Chapter art: the plane uses SMIL animation, so pause it for reduced motion
+if (reduceMotion) $$(".chapter__art").forEach((svg) => svg.pauseAnimations && svg.pauseAnimations());
 
 /* ---------- 5. Sindoor line fills with scroll ---------- */
 const track = $(".story__track");
