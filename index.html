@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arzoo Singh — Bridal Makeup Artist</title>
+  <meta name="description" content="Arzoo Singh is a bridal makeup artist based in Gurgaon, serving brides across India. From Rewa to every wedding, a calm, collaborative bridal experience." />
+  <meta name="theme-color" content="#5a0f17" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ============ THE VEIL (intro) ============ -->
+  <div class="veil" id="veil" aria-hidden="false">
+    <div class="veil__panel veil__panel--left"><span class="veil__border"></span></div>
+    <div class="veil__panel veil__panel--right"><span class="veil__border"></span></div>
+    <div class="veil__center">
+      <p class="veil__hindi" lang="hi">आरज़ू</p>
+      <p class="veil__meaning">noun &middot; <em>a heartfelt wish</em></p>
+      <button class="veil__btn" id="liftVeil" type="button">
+        <span>Lift the veil</span>
+      </button>
+      <p class="veil__hint">or press Enter</p>
+    </div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" aria-label="Arzoo Singh, home">Arzoo<span>.</span></a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span class="sr-only">Menu</span>
+    </button>
+    <nav class="nav__links" id="navLinks">
+      <a href="#founder">Arzoo</a>
+      <a href="#story">Her Story</a>
+      <a href="#way">Her Way</a>
+      <a href="#day">The Day</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#wings">Classes</a>
+      <a href="#gallery">Looks</a>
+      <a href="#hello" class="nav__cta">Say Hello</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO: SIGNATURE REEL ============ -->
+    <!-- Signature reel: media/hero.mp4 (from instagram.com/reel/Db5WmLuyL28), poster media/hero-poster.jpg, blurred backdrop media/hero-bg.mp4 -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <video class="hero__bg" id="heroBg" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
+        <source src="media/hero-bg.mp4" type="video/mp4" />
+      </video>
+      <div class="hero__shade"></div>
+
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--light">Bridal Makeup Artist &middot; Educator &middot; Gurgaon &middot; Pan India</p>
+        <h1 class="hero__name">
+          <span class="hero__line">Arzoo</span>
+          <span class="hero__line hero__line--italic">Singh</span>
+        </h1>
+        <p class="hero__tag">Every bride carries an <em>arzoo</em> — a wish for how she'll feel on her day. Arzoo's life's work is making that wish come true.</p>
+        <div class="hero__actions">
+          <a href="#hello" class="btn btn--gold">Plan your day</a>
+          <a href="#story" class="btn btn--ghost">Her story</a>
+        </div>
+      </div>
+
+      <figure class="hero__reel" id="heroReel">
+        <video class="hero__video" id="heroVideo" muted loop playsinline preload="auto" poster="media/hero-poster.jpg">
+          <source src="media/hero.mp4" type="video/mp4" />
+        </video>
+        <button type="button" class="hero__sound" id="heroSound" aria-pressed="false">
+          <span class="hero__sound-icon" aria-hidden="true"></span><span class="hero__sound-label">Sound on</span>
+        </button>
+        <figcaption>Her most-loved look on Instagram</figcaption>
+      </figure>
+
+      <a href="#founder" class="hero__scroll" aria-label="Scroll down"><span>Scroll</span><i></i></a>
+    </section>
+
+    <!-- ============ FOUNDER ============ -->
+    <section class="founder" id="founder">
+      <figure class="founder__portrait reveal">
+        <img src="images/arzoo.jpg" alt="Arzoo Singh, bridal makeup artist" loading="lazy" />
+      </figure>
+      <div class="founder__text reveal">
+        <p class="eyebrow">Meet the Founder</p>
+        <blockquote>
+          <p>“A bride should never feel like an appointment. It's the biggest day of her life, and my job is to make sure she lives it as her most confident, most radiant self.”</p>
+        </blockquote>
+        <p class="founder__sig">Arzoo Singh</p>
+        <p class="founder__role">Founder &amp; Lead Artist</p>
+        <a href="https://www.instagram.com/makeupartist_aarzoo/" class="founder__ig" target="_blank" rel="noopener">@makeupartist_aarzoo &rarr;</a>
+      </div>
+    </section>
+
+    <!-- ============ STORY: THE SINDOOR LINE ============ -->
+    <section class="story" id="story">
+      <header class="section-head">
+        <p class="eyebrow">Chapter One</p>
+        <h2>From a little girl in her mother's salon<br /><em>to brides across India</em></h2>
+      </header>
+
+      <div class="story__track">
+        <div class="sindoor" aria-hidden="true"><div class="sindoor__fill" id="sindoorFill"></div></div>
+
+        <article class="chapter reveal">
+          <span class="chapter__dot"></span>
+          <p class="chapter__when">Childhood &middot; Rewa, Madhya Pradesh</p>
+          <h3>The seed, planted at <em>Revive Makeover</em></h3>
+          <p>Arzoo grew up among the brushes, mirrors and laughter of <strong>Revive Makeover</strong>, the salon her mother, <strong>Anju Singh</strong>, built in Rewa. While other children played house, she played <em>bride</em>: draping dupattas, borrowing lipsticks, and dressing up to look like the brides she watched walk out of her mother's salon glowing.</p>
+        </article>
+
+        <article class="chapter chapter--right reveal">
+          <span class="chapter__dot"></span>
+          <p class="chapter__when">Training &middot; Delhi &amp; Indore</p>
+          <h3>A childhood game becomes <em>a craft</em></h3>
+          <p>She chased that dream to Delhi and Indore and trained in professional makeup. She learned skin, light, longevity and the technical side of bridal artistry, and never lost the reason she started: the look on a bride's face when she first sees herself.</p>
+        </article>
+
+        <article class="chapter reveal">
+          <span class="chapter__dot"></span>
+          <p class="chapter__when">2025 &middot; The first season</p>
+          <h3><span class="count" data-to="20">0</span> brides. <em>One city talking.</em></h3>
+          <p>In her very first wedding season, Arzoo did twenty bridal makeups and shook up Rewa's beauty industry. She didn't advertise. Every new bride came from someone else's wedding: a sister, a cousin, a friend who couldn't stop talking about her.</p>
+        </article>
+
+        <article class="chapter chapter--right reveal">
+          <span class="chapter__dot"></span>
+          <p class="chapter__when">The next season</p>
+          <h3>Word of mouth, <em><span class="count" data-to="2">0</span>&times; over</em></h3>
+          <p>The next season, her brides doubled. Her clients had become her storytellers. Arzoo didn't take any of it for granted. She saw it as a sign to dream bigger.</p>
+        </article>
+
+        <article class="chapter reveal">
+          <span class="chapter__dot"></span>
+          <p class="chapter__when">Today &middot; Gurgaon &rarr; Pan India</p>
+          <h3>Wherever your wedding is, <em>she'll be there</em></h3>
+          <p>Arzoo moved from Rewa to Gurgaon to take her artistry to a wider world. She now serves brides across India, still with small-town warmth and with a dream as big as the country: to become one of the most loved bridal artists in Indian weddings.</p>
+        </article>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat"><span class="stat__num"><span class="count" data-to="20">0</span></span><span class="stat__label">brides in her<br />debut season</span></div>
+        <div class="stat"><span class="stat__num"><span class="count" data-to="2">0</span>&times;</span><span class="stat__label">growth, purely<br />by word of mouth</span></div>
+        <div class="stat"><span class="stat__num">0</span><span class="stat__label">ads needed, brides<br />found her through brides</span></div>
+        <div class="stat"><span class="stat__num">∞</span><span class="stat__label">cities, one<br />bride at a time</span></div>
+      </div>
+    </section>
+
+    <!-- ============ HER WAY ============ -->
+    <section class="way" id="way">
+      <div class="way__intro">
+        <p class="eyebrow eyebrow--light">Chapter Two &middot; Her Way</p>
+        <h2>You're not a client.<br /><em>You're the bride.</em></h2>
+        <p class="way__lede">For a bride, it's the most important day of her life. Arzoo believes the hours before the pheras should feel like a deep breath, not a rush. Her process is calm and collaborative, a safe space where you're heard before you're painted.</p>
+
+        <div class="breathe" aria-hidden="true">
+          <div class="breathe__ring"></div>
+          <div class="breathe__ring breathe__ring--2"></div>
+          <p class="breathe__text" id="breatheText">breathe in</p>
+        </div>
+        <p class="breathe__caption">Take a breath. This is how her chair is meant to feel.</p>
+      </div>
+
+      <div class="pillars">
+        <article class="pillar reveal">
+          <span class="pillar__num">01</span>
+          <h3>Stress-free</h3>
+          <p>Unhurried timelines, a calm room and a plan you've agreed on ahead of time, so the morning has no surprises and nothing to panic about.</p>
+        </article>
+        <article class="pillar reveal">
+          <span class="pillar__num">02</span>
+          <h3>Collaborative</h3>
+          <p>Your face, your vision, your say. Arzoo listens first, suggests honestly and builds the look <em>with</em> you, not just <em>on</em> you.</p>
+        </article>
+        <article class="pillar reveal">
+          <span class="pillar__num">03</span>
+          <h3>A safe space</h3>
+          <p>Nerves, tears, last-minute doubts: all welcome. She creates an environment where you can be yourself, so you arrive at your wedding prepared and at ease.</p>
+        </article>
+        <article class="pillar reveal">
+          <span class="pillar__num">04</span>
+          <h3>Your best self</h3>
+          <p>The aim isn't to make you look like someone else. It's for you to look in the mirror, recognise yourself at your most radiant and walk out with your best energy.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ THE DAY (interactive) ============ -->
+    <section class="day" id="day">
+      <header class="section-head">
+        <p class="eyebrow">Chapter Three</p>
+        <h2>Your journey <em>with Arzoo</em></h2>
+        <p class="section-sub">Move through the moments. This is what being an Arzoo bride feels like.</p>
+      </header>
+
+      <div class="day__wrap">
+        <div class="day__steps" role="tablist" aria-label="Moments of the bridal journey">
+          <button role="tab" class="day__step is-active" aria-selected="true" data-i="0"><span>I</span>The First Hello</button>
+          <button role="tab" class="day__step" aria-selected="false" data-i="1"><span>II</span>The Trial</button>
+          <button role="tab" class="day__step" aria-selected="false" data-i="2"><span>III</span>The Countdown</button>
+          <button role="tab" class="day__step" aria-selected="false" data-i="3"><span>IV</span>The Morning</button>
+          <button role="tab" class="day__step" aria-selected="false" data-i="4"><span>V</span>The Reveal</button>
+        </div>
+
+        <div class="day__stage" role="tabpanel" aria-live="polite">
+          <div class="day__card is-active" data-i="0">
+            <p class="day__kicker">Weeks or months before</p>
+            <h3>A conversation, not a quote</h3>
+            <p>It starts with getting to know you: your outfits, your jewellery, your skin, your rituals and how you want to <em>feel</em>. Arzoo wants to understand the bride before she plans the look.</p>
+          </div>
+          <div class="day__card" data-i="1">
+            <p class="day__kicker">Before the wedding</p>
+            <h3>Finding your look, together</h3>
+            <p>You and Arzoo try ideas, adjust them and decide together. Nothing is final until you see yourself and say <em>"yes, that's me."</em></p>
+          </div>
+          <div class="day__card" data-i="2">
+            <p class="day__kicker">The days leading up</p>
+            <h3>Prepped for your best day</h3>
+            <p>Simple guidance on skin and rest, plus a timeline you both trust, so you walk into the morning feeling ready, not anxious.</p>
+          </div>
+          <div class="day__card" data-i="3">
+            <p class="day__kicker">The wedding morning</p>
+            <h3>A calm room in a busy house</h3>
+            <p>While the house buzzes with family, relatives and phone calls, your chair stays calm. You sit back, breathe and enjoy being pampered.</p>
+          </div>
+          <div class="day__card" data-i="4">
+            <p class="day__kicker">The moment</p>
+            <h3>The mirror, and you</h3>
+            <p>That first look. Arzoo lives for it: the moment a bride meets the most confident, radiant version of herself and carries that energy into every ritual of the day.</p>
+          </div>
+          <div class="day__progress"><i id="dayBar"></i></div>
+          <div class="day__nav">
+            <button type="button" id="dayPrev" aria-label="Previous moment">&larr;</button>
+            <button type="button" id="dayNext" aria-label="Next moment">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCES ============ -->
+    <section class="experiences" id="experiences">
+      <header class="section-head">
+        <p class="eyebrow">Chapter Four</p>
+        <h2>The <em>Experiences</em></h2>
+        <p class="section-sub">Each one is an experience built around you. Tap a card to see what's inside.</p>
+      </header>
+
+      <div class="exp-grid">
+        <article class="exp reveal" tabindex="0">
+          <div class="exp__inner">
+            <div class="exp__front">
+              <span class="exp__motif">✦</span>
+              <p class="exp__tag">The signature</p>
+              <h3>The Bridal Experience</h3>
+              <p>Your wedding-day look, from the first conversation to the final pin.</p>
+              <span class="exp__more">Discover +</span>
+            </div>
+            <div class="exp__back">
+              <h4>What it holds</h4>
+              <ul>
+                <li>Consultation on outfit, jewellery &amp; vision</li>
+                <li>Skin prep &amp; long-wear bridal makeup</li>
+                <li>Hair styling &amp; dupatta draping</li>
+                <li>A calm, unhurried getting-ready room</li>
+              </ul>
+              <a href="#hello" class="exp__link" data-interest="The Bridal Experience">Enquire &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exp reveal" tabindex="0">
+          <div class="exp__inner">
+            <div class="exp__front">
+              <span class="exp__motif">❀</span>
+              <p class="exp__tag">The celebrations</p>
+              <h3>Haldi, Mehendi &amp; Sangeet</h3>
+              <p>Lighter, joyful looks for the functions that lead up to the big day.</p>
+              <span class="exp__more">Discover +</span>
+            </div>
+            <div class="exp__back">
+              <h4>What it holds</h4>
+              <ul>
+                <li>A distinct look for each ceremony</li>
+                <li>Fresh, dewy, dance-proof finishes</li>
+                <li>Styles that flow into your bridal story</li>
+              </ul>
+              <a href="#hello" class="exp__link" data-interest="Pre-wedding functions">Enquire &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exp reveal" tabindex="0">
+          <div class="exp__inner">
+            <div class="exp__front">
+              <span class="exp__motif">◈</span>
+              <p class="exp__tag">The evenings</p>
+              <h3>Engagement &amp; Reception</h3>
+              <p>Glamorous looks for the camera, the spotlight and the late nights.</p>
+              <span class="exp__more">Discover +</span>
+            </div>
+            <div class="exp__back">
+              <h4>What it holds</h4>
+              <ul>
+                <li>Contemporary or classic glam</li>
+                <li>Photography-ready finish</li>
+                <li>Hair &amp; styling to match the outfit</li>
+              </ul>
+              <a href="#hello" class="exp__link" data-interest="Engagement / Reception">Enquire &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exp reveal" tabindex="0">
+          <div class="exp__inner">
+            <div class="exp__front">
+              <span class="exp__motif">✿</span>
+              <p class="exp__tag">The circle</p>
+              <h3>Family &amp; Bridesmaids</h3>
+              <p>For the mothers, sisters and best friends standing beside you.</p>
+              <span class="exp__more">Discover +</span>
+            </div>
+            <div class="exp__back">
+              <h4>What it holds</h4>
+              <ul>
+                <li>Party makeup for your loved ones</li>
+                <li>Looks that complement the bride</li>
+                <li>Planned around the bride's timeline</li>
+              </ul>
+              <a href="#hello" class="exp__link" data-interest="Family &amp; Bridesmaids">Enquire &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exp reveal" tabindex="0">
+          <div class="exp__inner">
+            <div class="exp__front">
+              <span class="exp__motif">✈</span>
+              <p class="exp__tag">Pan India</p>
+              <h3>Destination Weddings</h3>
+              <p>Based in Gurgaon, travelling wherever your wedding takes you.</p>
+              <span class="exp__more">Discover +</span>
+            </div>
+            <div class="exp__back">
+              <h4>What it holds</h4>
+              <ul>
+                <li>Travel to your wedding city or venue</li>
+                <li>Multi-day, multi-function coverage</li>
+                <li>Kit and timeline planned around the venue</li>
+              </ul>
+              <a href="#hello" class="exp__link" data-interest="Destination wedding">Enquire &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exp reveal" tabindex="0">
+          <div class="exp__inner">
+            <div class="exp__front">
+              <span class="exp__motif">◐</span>
+              <p class="exp__tag">Before the yes</p>
+              <h3>The Trial Session</h3>
+              <p>Meet Arzoo, try your look and fall in love with it before the day.</p>
+              <span class="exp__more">Discover +</span>
+            </div>
+            <div class="exp__back">
+              <h4>What it holds</h4>
+              <ul>
+                <li>A one-on-one session with Arzoo</li>
+                <li>Test looks, products &amp; shades</li>
+                <li>Refine until it feels like you</li>
+              </ul>
+              <a href="#hello" class="exp__link" data-interest="Trial session">Enquire &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ GIVING WINGS (educator) ============ -->
+    <section class="wings" id="wings">
+      <div class="wings__head reveal">
+        <svg class="wings__art" viewBox="0 0 600 260" aria-hidden="true"><path d="M300 190 Q187 219 59 239" style="--d:0.00s" /><path d="M300 190 Q181 189 72 184" style="--d:0.12s" /><path d="M300 190 Q187 162 105 140" style="--d:0.24s" /><path d="M300 190 Q203 139 151 109" style="--d:0.36s" /><path d="M300 190 Q225 124 203 93" style="--d:0.48s" /><path d="M300 190 Q250 116 252 91" style="--d:0.60s" /><path d="M300 190 Q275 115 294 102" style="--d:0.72s" /><path d="M300 190 Q413 219 541 239" style="--d:0.00s" /><path d="M300 190 Q419 189 528 184" style="--d:0.12s" /><path d="M300 190 Q413 162 495 140" style="--d:0.24s" /><path d="M300 190 Q397 139 449 109" style="--d:0.36s" /><path d="M300 190 Q375 124 397 93" style="--d:0.48s" /><path d="M300 190 Q350 116 348 91" style="--d:0.60s" /><path d="M300 190 Q325 115 306 102" style="--d:0.72s" /><circle cx="300" cy="190" r="6" /></svg>
+        <p class="eyebrow">Chapter Five &middot; Beyond the Bride</p>
+        <h2>Giving wings<br /><em>to her dreams</em></h2>
+        <p class="wings__lede">Arzoo is also a makeup instructor. Through classes and webinars, she teaches makeup to under-privileged girls and women, giving them a skill they can build an independent life on. She knows a brush in the right hands can become a career.</p>
+      </div>
+
+      <div class="wings__body">
+        <figure class="wings__reel reveal">
+          <!-- Class reel: media/class.mp4 (from instagram.com/reel/DWyxNm1Evu1) -->
+          <div class="wings__video">
+            <video id="classVideo" muted loop playsinline preload="metadata" poster="media/class-poster.jpg">
+              <source src="media/class.mp4" type="video/mp4" />
+            </video>
+            <button type="button" class="hero__sound wings__sound" id="classSound" aria-pressed="false">
+              <span class="hero__sound-icon" aria-hidden="true"></span><span class="hero__sound-label">Sound on</span>
+            </button>
+          </div>
+          <figcaption>Inside one of Arzoo's makeup classes</figcaption>
+        </figure>
+        <div class="wings__grid">
+          <article class="wing-card reveal">
+            <span class="wing-card__num">01</span>
+            <h3>Learn</h3>
+            <p>Classes and webinars that teach professional makeup from the basics up, the way Arzoo learned it herself.</p>
+          </article>
+          <article class="wing-card reveal">
+            <span class="wing-card__num">02</span>
+            <h3>Grow</h3>
+            <p>Confidence along with technique: how to work with clients, care for their skin and carry yourself as a professional.</p>
+          </article>
+          <article class="wing-card reveal">
+            <span class="wing-card__num">03</span>
+            <h3>Fly</h3>
+            <p>A skill that becomes a livelihood, and the freedom to stand on your own feet.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="wings__cta reveal">
+        <p>Want to learn, or know someone who should? Or want to help her reach more women?</p>
+        <div class="wings__btns">
+          <a href="#hello" class="btn btn--maroon" data-reason="I want to learn makeup / join a class">Join a class</a>
+          <a href="#hello" class="btn btn--outline" data-reason="Partner or support the classes">Partner with Arzoo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" id="gallery">
+      <header class="section-head">
+        <p class="eyebrow">Chapter Six</p>
+        <h2>Her <em>Brides</em></h2>
+        <p class="section-sub">Some of the brides who've sat in her chair. Tap any look to see it up close.</p>
+      </header>
+      <!-- Drop photos into /images named look-1.jpg … look-6.jpg. If a photo is missing, an elegant placeholder shows instead. -->
+      <div class="g-grid" id="gGrid">
+        <figure class="g-item g-item--tall reveal"><img src="images/look-1.jpg" alt="The Classic Red, a look by Arzoo Singh" loading="lazy" /><figcaption>The Classic Red</figcaption></figure>
+        <figure class="g-item reveal"><img src="images/look-2.jpg" alt="Haldi Glow, a look by Arzoo Singh" loading="lazy" /><figcaption>Haldi Glow</figcaption></figure>
+        <figure class="g-item reveal"><img src="images/look-3.jpg" alt="Reception Glam, a look by Arzoo Singh" loading="lazy" /><figcaption>Reception Glam</figcaption></figure>
+        <figure class="g-item g-item--wide reveal"><img src="images/look-4.jpg" alt="The Reveal, a look by Arzoo Singh" loading="lazy" /><figcaption>The Reveal</figcaption></figure>
+        <figure class="g-item reveal"><img src="images/look-5.jpg" alt="Soft Engagement, a look by Arzoo Singh" loading="lazy" /><figcaption>Soft Engagement</figcaption></figure>
+        <figure class="g-item g-item--tall reveal"><img src="images/look-6.jpg" alt="Rewa Bride, a look by Arzoo Singh" loading="lazy" /><figcaption>Rewa Bride</figcaption></figure>
+        <figure class="g-item reveal"><img src="images/look-7.jpg" alt="Mehendi Morning, a look by Arzoo Singh" loading="lazy" /><figcaption>Mehendi Morning</figcaption></figure>
+        <figure class="g-item g-item--wide reveal"><img src="images/look-8.jpg" alt="Sangeet Night, a look by Arzoo Singh" loading="lazy" /><figcaption>Sangeet Night</figcaption></figure>
+        <figure class="g-item reveal"><img src="images/look-9.jpg" alt="Golden Hour, a look by Arzoo Singh" loading="lazy" /><figcaption>Golden Hour</figcaption></figure>
+      </div>
+      <p class="g-cta"><a href="https://www.instagram.com/makeupartist_aarzoo/" target="_blank" rel="noopener" class="btn btn--maroon">See every bride on Instagram &rarr;</a></p>
+    </section>
+
+    <!-- ============ SAY HELLO (conversational form) ============ -->
+    <section class="hello" id="hello">
+      <div class="hello__side">
+        <p class="eyebrow eyebrow--light">The Last Chapter Is Yours</p>
+        <h2>Tell Arzoo<br /><em>about you</em></h2>
+        <p>Whether you're the bride, planning for someone you love, or simply here because you love bridal artistry, she'd love to know who you are and what brought you here.</p>
+        <p class="hello__note">Takes under a minute &middot; No spam, ever</p>
+      </div>
+
+      <form class="convo" id="convo" novalidate autocomplete="on">
+        <div class="convo__progress"><i id="convoBar"></i></div>
+
+        <!-- Step 0: name -->
+        <fieldset class="q is-active" data-step="name">
+          <legend>First things first, what's your name?</legend>
+          <input type="text" name="name" id="f-name" placeholder="Your name" autocomplete="name" required />
+          <p class="q__err" aria-live="polite"></p>
+          <button type="button" class="q__next">Continue <span>&rarr;</span></button>
+        </fieldset>
+
+        <!-- Step 1: reason -->
+        <fieldset class="q" data-step="reason">
+          <legend>Lovely to meet you, <span class="js-name">friend</span>. What brings you here?</legend>
+          <div class="chips" role="radiogroup">
+            <label class="chip"><input type="radio" name="reason" value="I'm the bride" /><span>💍 I'm the bride</span></label>
+            <label class="chip"><input type="radio" name="reason" value="Planning for a loved one" /><span>💐 Planning for a loved one</span></label>
+            <label class="chip"><input type="radio" name="reason" value="Wedding planner / photographer / vendor" /><span>📸 I'm a planner or vendor</span></label>
+            <label class="chip"><input type="radio" name="reason" value="I want to learn makeup / join a class" /><span>🎓 I want to learn makeup</span></label>
+            <label class="chip"><input type="radio" name="reason" value="Partner or support the classes" /><span>🕊️ Support the classes</span></label>
+            <label class="chip"><input type="radio" name="reason" value="Brand, press or collaboration" /><span>✨ Brand or press</span></label>
+            <label class="chip"><input type="radio" name="reason" value="Just admiring the work" /><span>🤍 Just admiring the work</span></label>
+          </div>
+          <p class="q__err" aria-live="polite"></p>
+          <div class="q__row">
+            <button type="button" class="q__back">&larr; Back</button>
+            <button type="button" class="q__next">Continue <span>&rarr;</span></button>
+          </div>
+        </fieldset>
+
+        <!-- Step 2: date & city (wedding only) -->
+        <fieldset class="q" data-step="when" data-wedding-only>
+          <legend>When and where is the big day?</legend>
+          <div class="q__grid">
+            <label>Wedding date<input type="date" name="date" id="f-date" /></label>
+            <label>City / venue<input type="text" name="city" placeholder="e.g. Jaipur" autocomplete="address-level2" /></label>
+          </div>
+          <label class="q__check"><input type="checkbox" name="dateUnsure" value="yes" /> We haven't fixed a date yet</label>
+          <div class="q__row">
+            <button type="button" class="q__back">&larr; Back</button>
+            <button type="button" class="q__next">Continue <span>&rarr;</span></button>
+          </div>
+        </fieldset>
+
+        <!-- Step 3: interests (wedding only) -->
+        <fieldset class="q" data-step="interest" data-wedding-only>
+          <legend>Which experiences are you dreaming of?</legend>
+          <div class="chips chips--multi">
+            <label class="chip"><input type="checkbox" name="interest" value="The Bridal Experience" /><span>Bridal day</span></label>
+            <label class="chip"><input type="checkbox" name="interest" value="Pre-wedding functions" /><span>Haldi / Mehendi / Sangeet</span></label>
+            <label class="chip"><input type="checkbox" name="interest" value="Engagement / Reception" /><span>Engagement / Reception</span></label>
+            <label class="chip"><input type="checkbox" name="interest" value="Family &amp; Bridesmaids" /><span>Family &amp; bridesmaids</span></label>
+            <label class="chip"><input type="checkbox" name="interest" value="Destination wedding" /><span>Destination wedding</span></label>
+            <label class="chip"><input type="checkbox" name="interest" value="Trial session" /><span>Trial session</span></label>
+          </div>
+          <div class="q__row">
+            <button type="button" class="q__back">&larr; Back</button>
+            <button type="button" class="q__next">Continue <span>&rarr;</span></button>
+          </div>
+        </fieldset>
+
+        <!-- Step 4: contact -->
+        <fieldset class="q" data-step="contact">
+          <legend>How can Arzoo reach you, <span class="js-name">friend</span>?</legend>
+          <div class="q__grid">
+            <label>Phone / WhatsApp<input type="tel" name="phone" id="f-phone" placeholder="+91" autocomplete="tel" /></label>
+            <label>Email<input type="email" name="email" id="f-email" placeholder="you@example.com" autocomplete="email" /></label>
+          </div>
+          <p class="q__err" aria-live="polite"></p>
+          <div class="q__row">
+            <button type="button" class="q__back">&larr; Back</button>
+            <button type="button" class="q__next">Continue <span>&rarr;</span></button>
+          </div>
+        </fieldset>
+
+        <!-- Step 5: message -->
+        <fieldset class="q" data-step="message">
+          <legend>Anything you'd like her to know?</legend>
+          <textarea name="message" rows="4" placeholder="Your vision, your nerves, your outfit colours, anything at all…"></textarea>
+          <div class="q__row">
+            <button type="button" class="q__back">&larr; Back</button>
+            <button type="submit" class="q__submit">Send to Arzoo <span>✦</span></button>
+          </div>
+        </fieldset>
+
+        <!-- Done -->
+        <div class="q q--done" data-step="done" tabindex="-1">
+          <p class="done__mark">✦</p>
+          <h3>Thank you, <span class="js-name">friend</span>.</h3>
+          <p class="done__msg" id="doneMsg">Arzoo will be in touch soon.</p>
+          <div class="done__actions">
+            <a class="btn btn--gold" id="sendWhatsApp" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+            <a class="btn btn--ghost" id="sendEmail" href="#">Send by email</a>
+          </div>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous">&larr;</button>
+    <figure><img id="lbImg" alt="" /><figcaption id="lbCap"></figcaption></figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next">&rarr;</button>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p class="footer__hindi" lang="hi">आरज़ू</p>
+    <p class="footer__line">Bridal Makeup Artist &amp; Educator &middot; Based in Gurgaon &middot; Serving brides across India</p>
+    <div class="footer__links">
+      <a href="https://www.instagram.com/makeupartist_aarzoo/" id="igLink" target="_blank" rel="noopener">Instagram</a>
+      <a href="#hello">Book a consultation</a>
+      <a href="#" id="waLink" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="footer__roots">With roots in <strong>Revive Makeover</strong>, Rewa, where it all began with Anju Singh.</p>
+    <p class="footer__copy">&copy; <span id="year">2026</span> Arzoo Singh</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
