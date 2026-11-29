@@ -260,6 +260,7 @@ p { margin: 0 0 1em; }
 .hero__content { max-width: 640px; }
 .hero__name { font-size: clamp(4rem, 11vw, 9.5rem); color: var(--ivory); letter-spacing: -.02em; line-height: .88; margin-bottom: 1.6rem; }
 .hero__line { display: block; }
+.hero__name--hi { font-family: var(--deva); font-weight: 400; letter-spacing: 0; line-height: 1.12; }
 .hero__line--italic { font-style: italic; color: var(--gold-soft); padding-left: .7em; }
 .hero__tag { font-family: var(--serif); font-size: clamp(1.15rem, 2vw, 1.5rem); color: rgba(248,241,231,.82); line-height: 1.5; max-width: 34ch; }
 .hero__tag em { color: var(--gold-soft); }
@@ -480,12 +481,6 @@ p { margin: 0 0 1em; }
 .way__intro { position: sticky; top: 120px; }
 .way__lede { font-size: 1.1rem; color: rgba(248,241,231,.78); margin-top: 1.6rem; max-width: 46ch; }
 
-.breathe { position: relative; width: 180px; height: 180px; margin: 48px 0 14px; display: grid; place-items: center; }
-.breathe__ring { position: absolute; inset: 0; border-radius: 50%; border: 1px solid var(--gold); animation: breathe 8s ease-in-out infinite; }
-.breathe__ring--2 { inset: 22px; border-color: rgba(227,199,143,.4); background: radial-gradient(circle, rgba(227,199,143,.18), transparent 70%); animation-delay: -.4s; }
-.breathe__text { position: relative; margin: 0; font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: var(--gold-soft); transition: opacity .6s; }
-.breathe__caption { font-size: .78rem; letter-spacing: .12em; color: rgba(248,241,231,.55); }
-@keyframes breathe { 0%, 100% { transform: scale(.72); opacity: .55; } 50% { transform: scale(1.05); opacity: 1; } }
 
 .pillars { display: grid; gap: 22px; }
 .pillar { padding: 34px 34px 28px; border: 1px solid rgba(227,199,143,.25); border-radius: 4px; background: rgba(255,255,255,.03); transition: background .5s, border-color .5s, transform .5s var(--ease); }

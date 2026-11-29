@@ -7,8 +7,9 @@ const CONFIG = {
   whatsapp: "91XXXXXXXXXX",            // country code + number, digits only, e.g. "919876543210"
   email: "hello@example.com",          // Arzoo's booking email
   instagram: "https://www.instagram.com/makeupartist_aarzoo/",
-  // Optional: paste a Formspree / Getform endpoint to also save every enquiry automatically,
-  // e.g. "https://formspree.io/f/xxxxxxx". Leave empty to skip.
+  // Optional: save every enquiry automatically. Paste either a Google Apps Script web app URL
+  // ("https://script.google.com/macros/s/.../exec", see tools/google-sheets-form.gs)
+  // or a Formspree endpoint ("https://formspree.io/f/xxxxxxx"). Leave empty to skip.
   formEndpoint: "",
 };
 
@@ -157,18 +158,6 @@ window.addEventListener("scroll", () => {
   requestAnimationFrame(() => { onScrollNav(); onScrollSindoor(); ticking = false; });
 }, { passive: true });
 onScrollNav(); onScrollSindoor();
-
-/* ---------- 6. Breathing circle ---------- */
-const breatheText = $("#breatheText");
-if (!reduceMotion) {
-  let inhale = true;
-  setInterval(() => {
-    breatheText.style.opacity = 0;
-    setTimeout(() => { inhale = !inhale; breatheText.textContent = inhale ? "breathe in" : "breathe out"; breatheText.style.opacity = 1; }, 600);
-  }, 4000);
-} else {
-  breatheText.textContent = "breathe";
-}
 
 /* ---------- 7. The Day (tabs) ---------- */
 const steps = $$(".day__step");
@@ -379,7 +368,11 @@ form.addEventListener("submit", async (e) => {
 
   if (CONFIG.formEndpoint) {
     try {
-      await fetch(CONFIG.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(d) });
+      // Google Apps Script can't answer CORS preflights, so send it as plain text (a "simple" request)
+      const isGoogle = CONFIG.formEndpoint.includes("script.google.com");
+      await fetch(CONFIG.formEndpoint, isGoogle
+        ? { method: "POST", body: JSON.stringify(d) }
+        : { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(d) });
     } catch (_) { /* the WhatsApp / email buttons remain as a fallback */ }
   }
 
