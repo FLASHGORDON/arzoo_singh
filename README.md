@@ -8,7 +8,7 @@ It's a static, single-page site in plain HTML, CSS and JavaScript. There's no bu
 
 | Section | What it does |
 |---|---|
-| **The veil** | Intro screen showing "आरज़ू" (a heartfelt wish). Click "Lift the veil", press Enter or scroll to open the site. |
+| **The veil** | Intro screen showing "आरज़ू" with the line "A bride's heartfelt wish". Click "Lift the veil", press Enter or scroll to open the site. |
 | **Hero** | Her name in Hindi, plus her signature Instagram reel with a sound toggle and a blurred video backdrop. |
 | **The Artist** | A short founder intro with her portrait, key numbers and signature styles. |
 | **Chapter One · Story** | A timeline with a red "sindoor" line that fills as you scroll. Each point has an animated SVG illustration: the salon, a little girl playing bride, 20 diyas, girls gossiping, a flight map. |
