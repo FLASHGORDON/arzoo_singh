@@ -42,13 +42,43 @@ veil.addEventListener("wheel", liftVeil, { passive: true });
 veil.addEventListener("touchmove", liftVeil, { passive: true });
 setTimeout(() => $("#liftVeil").focus({ preventScroll: true }), 300);
 
-/* ---------- 2. Signature reel (hero video) ---------- */
+/* ---------- 2. Videos: sound on by default ---------- */
+// Browsers only allow sound after the visitor has interacted with the page. Clicking
+// "Lift the veil" counts, so the reel can start with sound. If a browser still refuses,
+// the video plays muted instead and the button offers "Sound on".
 const heroVideo = $("#heroVideo");
 const heroBg = $("#heroBg");
 const soundBtn = $("#heroSound");
+const classVideo = $("#classVideo");
+
+function syncSoundBtn(video, btn) {
+  if (!btn) return;
+  btn.setAttribute("aria-pressed", String(!video.muted));
+  $(".hero__sound-label", btn).textContent = video.muted ? "Sound on" : "Sound off";
+}
+
+function playWithSound(video) {
+  if (!video) return;
+  // respect a visitor who muted this video themselves
+  video.muted = video.dataset.userMuted === "1";
+  const p = video.play();
+  if (p) p.catch(() => { video.muted = true; video.play().catch(() => {}); });
+}
+
+function wireSound(video, btn) {
+  if (!video || !btn) return;
+  video.addEventListener("volumechange", () => syncSoundBtn(video, btn));
+  btn.addEventListener("click", () => {
+    video.muted = !video.muted;
+    video.dataset.userMuted = video.muted ? "1" : "0";
+    if (!video.muted) video.play().catch(() => {});
+  });
+}
+wireSound(heroVideo, soundBtn);
 
 function startHeroVideo() {
-  [heroVideo, heroBg].forEach((v) => { const p = v.play(); if (p) p.catch(() => {}); });
+  playWithSound(heroVideo);
+  const p = heroBg.play(); if (p) p.catch(() => {});
 }
 heroVideo.addEventListener("loadeddata", () => hero.classList.add("has-video"));
 heroVideo.addEventListener("error", () => hero.classList.remove("has-video"), true);
@@ -57,39 +87,18 @@ heroVideo.addEventListener("play", () => {
   if (Math.abs(heroBg.currentTime - heroVideo.currentTime) > 0.3) heroBg.currentTime = heroVideo.currentTime;
 });
 
-soundBtn.addEventListener("click", () => {
-  const turnOn = heroVideo.muted;
-  heroVideo.muted = !turnOn;
-  if (turnOn) heroVideo.play().catch(() => {});
-  soundBtn.setAttribute("aria-pressed", String(turnOn));
-  $(".hero__sound-label", soundBtn).textContent = turnOn ? "Sound off" : "Sound on";
-});
-// pause when scrolled away (saves battery and data), resume when back
+// the opening reel plays only while on screen
 new IntersectionObserver(([e]) => {
   if (!veilLifted) return;
   if (e.isIntersecting) startHeroVideo(); else { heroVideo.pause(); heroBg.pause(); }
 }, { threshold: 0.15 }).observe(hero);
 
-/* ---------- Class reel (Giving Wings) ---------- */
-const classVideo = $("#classVideo");
-const classSound = $("#classSound");
 if (classVideo) {
-  // plays only while on screen, muted until the visitor asks for sound
   new IntersectionObserver(([e]) => {
-    if (e.isIntersecting && !reduceMotion) classVideo.play().catch(() => {});
+    // the class reel is always silent
+    if (e.isIntersecting && !reduceMotion) { classVideo.muted = true; classVideo.play().catch(() => {}); }
     else classVideo.pause();
   }, { threshold: 0.4 }).observe(classVideo);
-  classSound.addEventListener("click", () => {
-    const turnOn = classVideo.muted;
-    classVideo.muted = !turnOn;
-    if (turnOn) {
-      classVideo.play().catch(() => {});
-      // only one video with sound at a time
-      if (!heroVideo.muted) $("#heroSound").click();
-    }
-    classSound.setAttribute("aria-pressed", String(turnOn));
-    $(".hero__sound-label", classSound).textContent = turnOn ? "Sound off" : "Sound on";
-  });
 }
 
 /* ---------- 3. Nav ---------- */
